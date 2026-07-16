@@ -378,7 +378,7 @@ The client will generate a 6 digit code, which you have to enter in the already 
 
 ## Running a Speed Test
 
-:fa-solid fa-gauge-high: Go to [speed.travisflix.com](http://speed.travisflix.com/) to run a bandwidth test directly against the web server. This will give you the most accurate relevant network bandwidth results vs running it against an arbitrary location. If the download test results report less than ~30 Mbps your internet bandwidth is probably inadequate for streaming on my site.
+:fa-solid fa-gauge-high: Go to [speed.travisflix.com](http://speed.travisflix.com/) to run a bandwidth test directly against the web server. This will give you the most accurate relevant network bandwidth results vs running it against an arbitrary location. If the download test results report less than ~30 Mbps, your internet bandwidth is likely inadequate for streaming on TravisFlix. If there is a big discrepancy between reported results on this test and another such as speedtest.net, let me know in the [Telegram groupchat](#contact-me).
 
 ![tor-speed](_media/tor-speed.travisflix.com.jpg)
 
