@@ -100,7 +100,7 @@ The 802.11n standard can utilize both 2.4 + 5 Ghz frequencies. Just because you 
     * Your connection to your home router or switch has an issue
     * The available bandwidth is being consumed by another user
     * Your internet traffic is being shaped by your ISP with observable negative impact
-    * Go to [run a speed test](#run-a-speed-test) to run a bandwidth test directly against the travisflix.com server
+    * Go to [running a speed test](#running-a-speed-test) to run a bandwidth test directly against the server
 
 ![Playback](_media/playbackdata.png)
 
