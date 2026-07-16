@@ -587,7 +587,7 @@ This is my profile picture on Venmo:
 ## Contact Me
 
 * :incoming_envelope: **Email:** <travisrunyard@gmail.com>
-* :fab fa-telegram: **Telegram:** Join the [Group](https://t.me/+bpRYE4pTaRM1MmYx)
+* :fab fa-telegram: **Telegram:** [Join](https://t.me/+bpRYE4pTaRM1MmYx) the group chat
 * :fa-regular fa-address-card: **Website:** [about](https://blog.travisflix.com/about/)
 * :fa-solid fa-comments: ~~Join the Matrix Chatroom at [matrix.to/#/#travisflix.com:matrix.org](https://matrix.to/#/#travisflix.com:matrix.org)~~
 ---
