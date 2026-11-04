@@ -1,6 +1,5 @@
 # Support FAQ
 
-
 ## Having Trouble Logging In
 
 ### SELECT SERVER Error Message:
@@ -52,10 +51,10 @@ Most likely your IP address has been banned for entering an invalid username or 
 ![site-cant-be-reached](_media/site-cant-be-reached.png)
 
 :fa-solid fa-hourglass-end: Your options are:
+
 1. wait 2 hours and try again
 2. try from a different public IP address
 3. or you can contact me in the Telegram chatroom [t.me/travisflix](https://t.me/+bpRYE4pTaRM1MmYx)
-
 
 Fail2ban Conf:
 
@@ -75,7 +74,6 @@ ignoreself = true
 ignoreip = 47.157.254.159,172.18.0.1,172.18.0.2,172.18.0.3,172.18.0.4,172.18.0.5,10.10.10.73
 ```
 
-
 ## Media Stream Playback Problems
 
 ### Wireless Users
@@ -89,7 +87,6 @@ The 802.11n standard can utilize both 2.4 + 5 Ghz frequencies. Just because you 
 
 ![wifi-standards](_media/wifi-standards-quick-comparison-table.jpg)
 
-
 ### Hardwire Users
 
 1. During video playback—In your browser click the settings/cog :fa fa-cog: button underneath the progress bar to the right of the video controls
@@ -97,17 +94,16 @@ The 802.11n standard can utilize both 2.4 + 5 Ghz frequencies. Just because you 
 3. Click `PLAYBACK DATA`
 4. Under `Playback Info`, determine the play type displayed next to `Play method:`
 5. If it is `DirectPlay`, this means the server is streaming the direct media file to your computer without a problem, however the cause of intermittent buffering/glitching could be due to you not having enough bandwidth to support the playback of the media file. This does not necessarily mean your ISP connection does not have enough bandwidth, but could mean:
-    * Your connection to your home router or switch has an issue
-    * The available bandwidth is being consumed by another user
-    * Your internet traffic is being shaped by your ISP with observable negative impact
-    * Go to [running a speed test](#running-a-speed-test) to run a bandwidth test directly against the server
+   * Your connection to your home router or switch has an issue
+   * The available bandwidth is being consumed by another user
+   * Your internet traffic is being shaped by your ISP with observable negative impact
+   * Go to [running a speed test](#running-a-speed-test) to run a bandwidth test directly against the server
 
 ![Playback](_media/playbackdata.png)
 
 You can also get a sense for how much bandwidth is required by looking at the videos bitrate info which is available by clicking on the ellipsis  :fa-solid fa-ellipsis-vertical:  of the medias image poster, then clicking `Media Info`.
 
 ![ellipsis](_media/ellipsis.png) ... ![bitrate](_media/bitrate.png)
-
 
 ### Video Not Filling The Screen
 
@@ -121,17 +117,15 @@ First, try to eliminate the more obvious culprits such as using an old device, s
 
 1. Verify that you have sufficient internet download bandwidth. As a general rule of thumb you should have at least 20+ Mbps for streaming most movies and 40+ Mbps for TV Shows. Go to [speed.travisflix.com](http://speed.travisflix.com/) to test your bandwidth directly against the travisflix server.
 2. Check if [multiple versions](#how-to-stream-multiple-versions-of-a-film) are available of the stream you are having trouble with.
-    * If multiple versions exist then try selecting the version in the drop-down menu which was not selected by default, then hit Play.
-    * Versions with `RARBG` in the suffix are recommended.
-    ![multiple versions](_media/multiple-vers.png)
+   * If multiple versions exist then try selecting the version in the drop-down menu which was not selected by default, then hit Play.
+   * Versions with `RARBG` in the suffix are recommended.
+      ![multiple versions](_media/multiple-vers.png)
 3. If you still have the problem, message me in the telegram group at [t.me/travisflix](https://t.me/travisflix) :fab fa-telegram: or see more [contact info](#contact-me).
-
 
 ### Subtitles Not Loading
 
 :far fa-closed-captioning: This problem mostly occurs with TV show episodes, but could occur with some movies as well. After you have selected the subtitle and it fails, wait about 15 seconds and re-select the same subtitle again.
 The root cause results from the server needing to retrieve the entire media file from the data-source before the subtitle stream can be extracted and pushed out to the client.
-
 
 ## Supported Devices or Platforms
 
@@ -271,8 +265,6 @@ Links:
 
 * [github.com/jellyfin/jellyfin-tizen](https://github.com/jellyfin/jellyfin-tizen)
 
-
-
 ### Cross-Platform Clients
 
 **Kodi**
@@ -296,7 +288,6 @@ Links:
 
 * [github.com/jellyfin/jellycon](https://github.com/jellyfin/jellycon)
 * [Installing](https://jellyfin.org/docs/general/clients/kodi.html)
-
 
 **Jellyfin Media Player**
 
@@ -332,11 +323,9 @@ Links:
 
 * [github.com/Aanok/jftui](https://github.com/Aanok/jftui)
 
-
 ## Official Jellyfin Docs & FAQ
 
 The official Jellyfin Documentation is at [jellyfin.org/docs/](https://jellyfin.org/docs/) and the official FAQ is at [jellyfin.org/docs/general/faq](https://jellyfin.org/docs/general/faq). While I try to keep these Support docs updated the best I can, you should view the official Docs site as the most authoritative information source.
-
 
 ## How to Stream Multiple Versions of a Film
 
@@ -356,7 +345,6 @@ Apocolypse Now (1979) has 3 distinct editions available:
 
 ![versions](_media/versions.png)
 
-
 ## How to use Quick Connect
 
 Starting with Jellyfin server version 10.7.0 and supported clients, you can use Quick Connect to sign in to your account without the need of a password. You need to previously be logged into a supported client, like the default Jellyfin Web Client.
@@ -375,13 +363,11 @@ The client will generate a 6 digit code, which you have to enter in the already 
 
 ![quick-connect](_media/quick-connect.png)
 
-
 ## Running a Speed Test
 
 :fa-solid fa-gauge-high: Go to [speed.travisflix.com](http://speed.travisflix.com/) to run a bandwidth test directly against the web server. This will give you the most accurate relevant network bandwidth results vs running it against an arbitrary location. If the download test results report less than ~30 Mbps, your internet bandwidth is likely inadequate for streaming on TravisFlix. If there is a big discrepancy between reported results on this test and another such as speedtest.net, let me know in the [Telegram groupchat](#contact-me).
 
 ![tor-speed](_media/tor-speed.travisflix.com.jpg)
-
 
 ## Media Information & Standards
 
@@ -390,33 +376,32 @@ The client will generate a 6 digit code, which you have to enter in the already 
 Virtually all media on the site will be using the video/audio codec specs listed below.
 The actual media file itself may be in either the standard "mp4" ([Mpeg-4](https://en.wikipedia.org/wiki/MPEG-4_Part_14)), or "mkv" ([Matroska](https://en.wikipedia.org/wiki/Matroska)), which are referred to as containers. Containers themselves have nothing to do with the codec used for the video and audio streams. Containers can be thought of as universally recognized digital media delivery packages. However despite this understanding, shitty media handling implementation by the major mobile OS developers (you know the ones I'm talkin' about) may force the server to strip the container off of the internal media streams before repackaging and delivering it to mobile devices in a format more easily consumed, such as "ts" ([Transport Stream](https://en.wikipedia.org/wiki/MPEG_transport_stream)).
 
-
-| **Video**||
-|---|---|
-| Format: | AVC |
-| Format/Info: | Advanced Video Codec |
-| Format profile: | High@L4.1 |
-| Format settings: | CABAC / 4 Ref Frames |
-| Codec ID/Info: | Advanced Video Coding |
-| Bit rate: | 2 500 kb/s |
-| Frame rate mode: | Constant |
-| Frame rate: | 23.976 (23976/1000) FPS |
-| Color space: | YUV |
-| Bit depth: | 8 bits |
-| Scan type: | Progressive |
-| Writing library: | x264 core 152 r2851M ba24899 |
-|  ||
-|**Audio**||
-| Format: | AAC LC |
-| Format/Info: | Advanced Audio Codec Low Complexity |
-| Codec ID: | mp4a-40-2 |
-| Bit rate mode: | Constant |
-| Bit rate: | 224 kb/s |
-| Channel(s): | 6 channels |
-| Channel layout: | C L R Ls Rs LFE |
-| Sampling rate: | 48.0 kHz |
-| Frame rate: | 46.875 FPS (1024 SPF) |
-| Compression mode: | Lossy |
+| **Video**         |                                     |
+| ----------------- | ----------------------------------- |
+| Format:           | AVC                                 |
+| Format/Info:      | Advanced Video Codec                |
+| Format profile:   | High@L4.1                           |
+| Format settings:  | CABAC / 4 Ref Frames                |
+| Codec ID/Info:    | Advanced Video Coding               |
+| Bit rate:         | 2 500 kb/s                          |
+| Frame rate mode:  | Constant                            |
+| Frame rate:       | 23.976 (23976/1000) FPS             |
+| Color space:      | YUV                                 |
+| Bit depth:        | 8 bits                              |
+| Scan type:        | Progressive                         |
+| Writing library:  | x264 core 152 r2851M ba24899        |
+|                   |                                     |
+| **Audio**         |                                     |
+| Format:           | AAC LC                              |
+| Format/Info:      | Advanced Audio Codec Low Complexity |
+| Codec ID:         | mp4a-40-2                           |
+| Bit rate mode:    | Constant                            |
+| Bit rate:         | 224 kb/s                            |
+| Channel(s):       | 6 channels                          |
+| Channel layout:   | C L R Ls Rs LFE                     |
+| Sampling rate:    | 48.0 kHz                            |
+| Frame rate:       | 46.875 FPS (1024 SPF)               |
+| Compression mode: | Lossy                               |
 
 TravisFlix is a self-curated reflection of my personal taste in film, in general. There is a heavy concentration of media in the documentary genre in both the movies and TV series categories (16% of the movies and 28% of the tv shows are documentaries).
 q
@@ -424,14 +409,12 @@ You can view them by using the **GENRES** link at the top of each media type, th
 
 ![genre-documentary](_media/genre-documentary.png)
 
-
 ## Movies Still in the Theater
 
 Occasionally I will add movies that are still playing in movie theaters if the video/audio quality is sufficient for the time being.
 If the movie title includes the words HDTS, or HDCAM then you can be sure that the particular movie is not the final release quality.
 
 ![hdts](_media/hdts.webp)
-
 
 ## Downloading Movies & Shows
 
@@ -462,11 +445,9 @@ webserver config:
     }
 ```
 
-
 ## Remote Control of Shared Devices
 
 :fa-brands fa-slideshare: Sorry, feature had been broken ever since I applied network-level firewall rules. You should now be able to control your other devices as long as you are logged in with the same account. Problem was inbound UDP/1900 for DLNA not open, whoopsie daisy. [travisflix.com](https://travisflix.com/) ~~traverses two independent reverse proxies as well~~ so things can get a little confusing and hard to keep track of for me.
-
 
 1. Log in with your browser first
 2. Log in with the device you are wanting to remotely control (must not be identical to the controlling device, needs separate internal ID's)
@@ -479,11 +460,9 @@ webserver config:
 
 ![Remote Control 02](_media/remote-control-02.png)
 
-
 ## Media Requests
 
 :fas fa-cloud-upload-alt: All users who have an active account can login and request media at [request.travisflix.com](https://request.travisflix.com).
-
 
 ## Plain-text media list/index
 
@@ -528,36 +507,26 @@ else
 fi
 ```
 
-
 ## TravisFlix Website Status
 
-|**Webserver Accessibility**|**Jellyfin Healthcheck**|
-|---|---|
-| ![TravisFlix](https://cronitor.io/badges/74QpG3/production/-9gFzjCzvBNYCZVQuQmUXsKRH1M.svg) | ![jellyfin-healthcheck](https://healthchecks.io/b/2/760f374e-97d1-469f-9eb3-b0df00dd993a.svg) |
+| Status | **Uptime** | **Avg. Latency** |
+| :---: |:---:| :---: |
+| <img src="https://status.travisflix.com/api/badge/2/status" title="" alt="Status" /> | <img src="https://status.travisflix.com/api/badge/2/uptime" title="" alt="TravisFlix" /> | <img src="https://status.travisflix.com/api/badge/2/avg-response/1" title="" alt="Avg Response" /> |
 
-:fas fa-server: See [status.travisflix.com](https://status.travisflix.com/) for a birds-eye-view status, or scroll below for detailed [server statistics](#server-statistics) (cpu/memory/hard disk/network resource utilization etc.).
+:fas fa-server: See [status.travisflix.com](https://status.travisflix.com/) for the overall site status, ~~or scroll below for detailed [server statistics](#server-statistics) (cpu/memory/hard disk/network resource utilization etc.)~~.
 
-> The cumulative 30-day HTTPS uptime for the travisflix.com web service has on average been 99.95% - 99.99%
-
-![TravisFlix Uptime](_media/travisflix-status-09182022.png)
-<br>
-![TravisFlix Uptime](_media/travisflix-status-all-06042021.png)
+![TravisFlix Uptime](_media/travisflix-status-uptimekuma.webp)
 
 
 ## Server Statistics
 
-:fas fa-server: [statistics.travisflix.com](https://statistics.travisflix.com/)
-
-
-The following iframe represents the same data as on [statistics.travisflix.com](https://statistics.travisflix.com/).
+:fas fa-server: ~~[statistics.travisflix.com](https://statistics.travisflix.com/)~~ is deprecated.
 
 <iframe src="//statistics.travisflix.com/netdata-dark.html" width="100%" height="870px" style="border:0px;overflow-y:visible;" scrolling="yes"></iframe>
-
 
 ## How to Support/Donate
 
 Please donate if you are able to spare a few dollars.
-
 
 ### Cash App
 
@@ -573,16 +542,14 @@ This is my profile picture on Venmo:
 
 ![profile-helmet](_media/profile-helmet.jpg)  
 
-
-### Bitcoin 
+### Bitcoin
 
 :fa-brands fa-bitcoin: Use the following Bitcoin address or QR code
 
-| |
-|:---:|
+|                                                                                                  |
+|:------------------------------------------------------------------------------------------------:|
 | [bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l](bitcoin:bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l) |
-| ![QR Code](_media/bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l.png) |
-
+| ![QR Code](_media/bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l.png)                                |
 
 ## Contact Me
 
@@ -590,4 +557,5 @@ This is my profile picture on Venmo:
 * :fab fa-telegram: **Telegram:** [Join](https://t.me/+bpRYE4pTaRM1MmYx) the group chat
 * :fa-regular fa-address-card: **Website:** [about](https://blog.travisflix.com/about/)
 * :fa-solid fa-comments: ~~Join the Matrix Chatroom at [matrix.to/#/#travisflix.com:matrix.org](https://matrix.to/#/#travisflix.com:matrix.org)~~
+
 ---
