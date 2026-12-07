@@ -525,7 +525,6 @@ Please donate if you are able to spare a few dollars.
 
 <a href="https://www.buymeacoffee.com/travisflix"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕️&slug=travisflix&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" /></a>
 
-
 ### Cash App
 
 Cash App ID: [$visualblind](https://cash.app/$visualblind)
@@ -544,10 +543,9 @@ This is my profile picture on Venmo:
 
 :fa-brands fa-bitcoin: Use the following Bitcoin address or QR code
 
-|                                                                                                  |
-|:------------------------------------------------------------------------------------------------:|
-| [bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l](bitcoin:bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l) |
-| ![bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l](_media/qrcode-bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l.png)                                |
+> [bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l](bitcoin:bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l)
+
+![bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l](_media/qrcode-bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l.png)
 
 ## Contact Me
 
