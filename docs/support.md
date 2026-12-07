@@ -30,7 +30,7 @@ If you are a technical user and do not want to clear all cookies, you may clear 
 
 Right click the "https://travisflix.com" entry under Local Storage, and select `Delete All`.
 
-!> If this has not resolved the problem, [check the status page](#travisflix-website-status) and/or the real time [server statistics](#server-statistics).
+!> If this has not resolved the problem, check the [status page](#website-status) ~~and/or the real time [server statistics](#server-statistics)~~.
 
 ### Connection Failure
 
@@ -507,26 +507,24 @@ else
 fi
 ```
 
-## TravisFlix Website Status
+## Website Status
+
+:fas fa-server: Go to [status.travisflix.com](https://status.travisflix.com/) for the overall site status.
 
 | Status | **Uptime** | **Avg. Latency** |
 | :---: |:---:| :---: |
 | <img src="https://status.travisflix.com/api/badge/2/status" title="" alt="Status" /> | <img src="https://status.travisflix.com/api/badge/2/uptime" title="" alt="TravisFlix" /> | <img src="https://status.travisflix.com/api/badge/2/avg-response/1" title="" alt="Avg Response" /> |
 
-:fas fa-server: See [status.travisflix.com](https://status.travisflix.com/) for the overall site status, ~~or scroll below for detailed [server statistics](#server-statistics) (cpu/memory/hard disk/network resource utilization etc.)~~.
-
 ![TravisFlix Uptime](_media/travisflix-status-uptimekuma.webp)
-
-
-## Server Statistics
-
-:fas fa-server: ~~[statistics.travisflix.com](https://statistics.travisflix.com/)~~ is deprecated.
-
-<iframe src="//statistics.travisflix.com/netdata-dark.html" width="100%" height="870px" style="border:0px;overflow-y:visible;" scrolling="yes"></iframe>
 
 ## How to Support/Donate
 
 Please donate if you are able to spare a few dollars.
+
+### Buymeacoffee
+
+<a href="https://www.buymeacoffee.com/travisflix"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕️&slug=travisflix&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" /></a>
+
 
 ### Cash App
 
