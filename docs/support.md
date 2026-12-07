@@ -547,7 +547,7 @@ This is my profile picture on Venmo:
 |                                                                                                  |
 |:------------------------------------------------------------------------------------------------:|
 | [bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l](bitcoin:bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l) |
-| ![QR Code](_media/bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l.png)                                |
+| ![bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l](_media/qrcode-bc1q7yrxlfgj3e8xe2unx9vtup282m23f3tc0nma4l.png)                                |
 
 ## Contact Me
 
